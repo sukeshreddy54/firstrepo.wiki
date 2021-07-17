@@ -1,4 +1,4 @@
-<img src="IMG_20190825_135036_Bokeh.jpg" width="100">
+![Tux, the Linux mascot](IMG_20190825_135036_Bokeh.jpg)
 
 
 
